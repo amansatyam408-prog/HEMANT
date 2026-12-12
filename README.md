@@ -49,3 +49,7 @@ The dashboard needs a persistent Python server; it cannot run on Vercel's server
 3. Click **Deploy**. The service installs `requirements.txt`; no secrets are required. Share the URL provided by Streamlit after the app is ready.
 
 The app uses only synthetic demonstration data. Review the hosting provider's sharing and privacy settings before publishing.
+
+## Vercel version
+
+The `web/` folder provides a static Vercel-compatible dashboard with precomputed single-market analyses generated from the same Python engine and synthetic data. It does not run Streamlit or the FastAPI server on Vercel. Regenerate the fixture after changing the engine or CSVs with `python scripts/build_web_data.py`. Deploy the repository on Vercel using `vercel.json` (output directory `web`).
