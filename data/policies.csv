@@ -1,0 +1,11 @@
+id,product_id,market_id,policy,detail,impact
+PO01,P02,M04,SASO/SABER certification,"Food products need SASO conformity and SABER registration before shipment",medium
+PO02,P02,M01,Phytosanitary certificate,"Rice shipments require plant quarantine clearance and aflatoxin limits",low
+PO03,P03,M08,ECOWAS standards,"West African markets require conformity assessment and labelling in French",medium
+PO04,P06,M02,FDA dossier approval,"US pharma exports need FDA facility registration and ANDA/DMF filings",high
+PO05,P06,M03,MHRA / UKCA requirements,"UK pharma needs MHRA licensing; devices need UKCA marking",high
+PO06,P07,M11,CE marking,"Auto parts for Germany need CE conformity and REACH declarations",medium
+PO07,P10,M03,UK REACH + labelling,"Footwear needs chemical compliance and fibre-content labelling",medium
+PO08,P12,M12,JFFA / residue testing,"Japan requires residue and heavy-metal testing for seafood",high
+PO09,P15,M03,GOTS certification,"Organic yarn claims need GOTS chain-of-custody certification",medium
+PO10,P08,M01,Kimberley Process certificate,"Rough diamonds need KP certification; polished stones need origin docs",high

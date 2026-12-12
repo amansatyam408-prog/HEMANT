@@ -1,0 +1,9 @@
+id,product_id,product_name,grade,price_low,price_high,currency,unit,quote_type,date,source,verified
+PR01,P02,White rice,5% broken,398,403,USD,tonne,FOB,2025-11-15,Illustrative example (not sourced),false
+PR02,P02,Parboiled rice,5% broken,396,401,USD,tonne,FOB,2025-11-15,Illustrative example (not sourced),false
+PR03,P04,Small cardamom,8mm,2741.15,2741.15,INR,kg,EXW,2025-11-10,Illustrative example (not sourced),false
+PR04,P09,Turmeric powder,High curcumin,165,215,INR,kg,FOB,2025-11-12,Illustrative example (not sourced),false
+PR05,P12,Frozen shrimp,16/20 count,520,545,INR,kg,FOB,2025-11-08,Illustrative example (not sourced),false
+PR06,P13,Cashew kernels,W320,890,920,INR,kg,FOB,2025-11-05,Illustrative example (not sourced),false
+PR07,P01,Industrial pump components,Centrifugal,510,540,INR,kg,FOB,2025-11-06,Industry survey (illustrative),false
+PR08,P06,Generic pharmaceuticals,Bulk API,1240,1310,INR,kg,FOB,2025-11-09,Industry survey (illustrative),false

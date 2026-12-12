@@ -1,0 +1,9 @@
+# BharatTrade AI — MVP dependencies (Slide 12 stack)
+# Core engine (bharattrade/scoring, economics, agents, data_loader) is stdlib-only
+# and runs without any of these. Install for API + dashboard + tests.
+fastapi>=0.110
+uvicorn>=0.29
+streamlit>=1.33
+pydantic>=2.6
+pytest>=8.0
+httpx>=0.27
